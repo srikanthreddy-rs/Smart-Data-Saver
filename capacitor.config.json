@@ -1,0 +1,9 @@
+import type { CapacitorConfig } from '@capacitor/cli';
+
+const config: CapacitorConfig = {
+  appId: 'com.smartdatasaver.app',
+  appName: 'Smart Data Saver',
+  webDir: 'dist'
+};
+
+export default config;
